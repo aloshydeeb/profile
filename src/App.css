@@ -1,38 +1,66 @@
 .App {
   text-align: center;
-}
-
-.App-logo {
-  height: 40vmin;
-  pointer-events: none;
-}
-
-@media (prefers-reduced-motion: no-preference) {
-  .App-logo {
-    animation: App-logo-spin infinite 20s linear;
-  }
-}
-
-.App-header {
-  background-color: #282c34;
+  margin: 0;
+  padding: 20px;
   min-height: 100vh;
   display: flex;
   flex-direction: column;
+  justify-content: space-between;
+  background-color: #f4f4f9;
+}
+
+.profile-container {
+  display: flex;
+  flex-direction: column;
   align-items: center;
+  gap: 15px;
+  padding: 20px;
+}
+
+.circle {
+  width: 150px;
+  height: 150px;
+  overflow: hidden;
+  border-radius: 50%;
+  margin-bottom: 20px;
+  border: 3px solid #61dafb;
+}
+
+.App-logo {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.App-header {
+  flex: 1;
+  display: flex;
   justify-content: center;
-  font-size: calc(10px + 2vmin);
+  align-items: center;
+}
+
+.App-footer {
+  padding: 10px;
+  font-size: 14px;
+  color: #666;
+  background-color: #f8f9fa;
+}
+
+.view-more-btn {
+  padding: 12px 24px;
+  font-size: 16px;
+  background-color: #61dafb;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+.view-more-btn:hover {
+  background-color: #21a1f1;
+}
+
+.view-more-btn a {
   color: white;
-}
-
-.App-link {
-  color: #61dafb;
-}
-
-@keyframes App-logo-spin {
-  from {
-    transform: rotate(0deg);
-  }
-  to {
-    transform: rotate(360deg);
-  }
+  text-decoration: none;
 }

@@ -1,0 +1,55 @@
+.projects-page {
+  text-align: center;
+  padding: 40px 20px;
+  background-color: #f4f4f9;
+  min-height: 100vh;
+}
+
+.projects-container {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);  /* كل اثنين جنب بعض (2 أعمدة) */
+  gap: 30px;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.project-card {
+  background-color: #ffffff;
+  border-radius: 10px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+  overflow: hidden;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;  /* حركة hover */
+  cursor: pointer;
+}
+
+.project-card:hover {
+  transform: scale(1.05);  /* تكبير خفيف عند hover */
+  box-shadow: 0 8px 16px rgba(0, 0, 0, 0.2);
+}
+
+.project-image {
+  width: 100%;
+  height: 200px;
+  object-fit: cover;
+}
+
+.project-content {
+  padding: 20px;
+}
+
+.project-content h2 {
+  font-size: 22px;
+  margin-bottom: 10px;
+  color: #333;
+}
+
+.project-content p {
+  font-size: 16px;
+  color: #666;
+  margin-bottom: 10px;
+}
+
+.project-date {
+  font-size: 14px;
+  color: #999;
+}
