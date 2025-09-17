@@ -7,8 +7,8 @@ import project4 from './image/my-fourth-project.jpeg';
 
 function Projects() {
   const projects = [
-    { id: 1, image: project1, title: "My first project", description: "Templatanto wobatis. مقدمة من HTML و CSS انشاء موقع الكتروني لتعلم هذا القالب اجتماع تعليمي بصيغة", date: "2023-04-15" },
-    { id: 2, image: project2, title: "My second project", description: "من البسة و اكسسوارات و عطورات انشاء موقع ويب لتجارة الكترونية لمجموعة براندات شهيرة", date: "2024-07-20" },
+    { id: 1, image: project1, title: "My first project", description: "انشاء موقع الكتروني ل قالب اجتماع تعليمي HTML CSS مقدم من موقع TemplateMo", date: "2023-04-15" },
+    { id: 2, image: project2, title: "My second project", description: "انشاء موقع ويب لتجارة الالكترونية لمجموعة براندات شهيرة من البسة و اكسسوارات و عطورات .", date: "2024-07-20" },
     { id: 3, image: project3, title: "My third project", description: "تصميم واجهة موقع لكتب الاطفال", date: "2024-09-10" },
     { id: 4, image: project4, title: "My fourth project", description: "تصميم واجهة تطبيق كتب رقمية", date: "2025-01-05" },
   ];

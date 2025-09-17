@@ -1,6 +1,6 @@
 import logo from './alaa.jpg';
 import './App.css';
-import Navbar from './componentes/Navbarnpm';
+import Navbar from './componentes/Navbar';
 import Projects from './projects';
 import { BrowserRouter as Router, Route, Routes, Link } from 'react-router-dom';
 
